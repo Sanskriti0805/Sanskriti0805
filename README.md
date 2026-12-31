@@ -1,31 +1,34 @@
-### Hi, I'm Sanskriti 👋
+# Hi, I'm Sanskriti
 
-I build voice agents and LLM-powered tools, and I contribute to open source at [Accord Project](https://github.com/accordproject) (Linux Foundation), working towards GSoC 2027.
+I build AI agents and the checks that tell you when they are wrong. I'm in Jaipur, India, finishing a B.Tech in Communication and Computer Engineering at LNMIIT in 2027.
 
-#### Open source
+I work in the founder's office at Valcat, a US-based GTM outbound company, where I own the AI and automation layer across eight B2B clients with a team of four. Before that I freelanced through college and shipped websites for 50+ clients.
 
-- **Accord Project**, on the Template Playground and the template engine:
-  - [template-playground#1326](https://github.com/accordproject/template-playground/pull/1326): Simulate runs the class that `logic.ts` exports as default, as the engine does
-  - [template-playground#1348](https://github.com/accordproject/template-playground/pull/1348): the built-in logic samples now pass the template engine's runtime checks
-  - Reported [template-engine#255](https://github.com/accordproject/template-engine/issues/255): `init()` returns events without the checks `trigger()` applies
-  - Reviewed [template-playground#1250](https://github.com/accordproject/template-playground/pull/1250) (merged)
-- **Typelevel**: migrated doobie's test suite to MUnit and Cats Effect ([typelevel/doobie](https://github.com/typelevel/doobie), merged)
+**[Portfolio](https://sanskriti-arora-portfolio.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/sanskriti-arora-452454293/)
 
-#### Projects
+## Open source
 
-| Project | What it does |
-|---|---|
-| [VoiceOps AI](https://github.com/Sanskriti0805/voiceops-ai) | Voice-first growth agent on the Gemini Live API. Founders ask in Hinglish, Hindi, English or Tamil why their site isn't selling; it finds the cause in their analytics and drafts the fix, with policy checks and an approval queue. |
-| [Voice AI Receptionist](https://github.com/Sanskriti0805/Voice-AI-Agent-Assignment) | Voice agent that books, moves and cancels hospital appointments, with an eval harness and latency work. |
-| [IntegratedGov AI](https://prototype-ai-for-bharat.vercel.app/) | Team project for panchayats: NyayMitra turns a citizen's voice complaint into a legal notice, grounded in Indian law with AWS Bedrock and RAG. |
-| [Credify](https://credify-topaz.vercel.app) | Loan eligibility prediction that explains its decision (SHAP) and shows what to change before reapplying. |
-| [Verdict](https://verdict-two-ebon.vercel.app) | Students log why they were cut from a hiring round in 30 seconds; the coded reasons add up to per-company rejection data. |
-| [SignSphere](https://github.com/Sanskriti0805/Microsoft_Imagine) | Speech-to-sign-language translator front end, for the Microsoft Imagine Cup. |
+12 pull requests merged into other people's projects, and about 30 more in review.
 
-#### Tools
+- **[OWASP CTF in a Box](https://github.com/OWASP/owasp-ctf-in-a-box)**: 7 merged fixes to the scoring, sync and admin screens of a self-hosted capture-the-flag kit. [See them](https://github.com/OWASP/owasp-ctf-in-a-box/pulls?q=is%3Apr+author%3ASanskriti0805+is%3Amerged)
+- **[Accord Project](https://github.com/accordproject)** (Linux Foundation): 4 merged fixes to the agreement protocol server, with more open across the template engine, Concerto and its code generators. [Merged](https://github.com/accordproject/apap/pulls?q=is%3Apr+author%3ASanskriti0805+is%3Amerged) · [all of them](https://github.com/pulls?q=is%3Apr+author%3ASanskriti0805+org%3Aaccordproject)
+- **[Typelevel doobie](https://github.com/typelevel/doobie/pull/2218)**: moved the test suite to MUnit and Cats Effect.
 
-TypeScript · JavaScript · Python · React / Next.js · Node.js · Gemini · AWS Bedrock · Supabase · Vercel
+I'm working towards Google Summer of Code 2027 with these two organisations.
 
-#### Contact
+## Projects
 
-[LinkedIn](https://www.linkedin.com/in/sanskriti-arora-452454293/) · [Portfolio](https://sanskriti-arora-portfolio.vercel.app)
+| Project | What it does | What I measured |
+|---|---|---|
+| [source-only-qa](https://github.com/Sanskriti0805/source-only-qa) | A small fine-tuned model that answers only from the document it is given, in four languages, or says the answer is not there. | Made-up answers fell from 32.8% to 6.3% on generated documents, and from 29.4% to 20.2% on real ones. |
+| [invoice-erp-agent](https://github.com/Sanskriti0805/invoice-erp-agent) | Reads supplier invoice PDFs with a local model and files them in Odoo as vendor bills. Unsure ones are held for a person. | On 50 synthetic invoices: 33 posted, 17 held, none posted wrong. |
+| [tarnfield-submission-desk](https://github.com/Sanskriti0805/tarnfield-submission-desk) | Intake and underwriting triage for a fictional commercial insurer. [Live](https://tarnfield-submission-desk-teal.vercel.app) | |
+| [voiceops-ai](https://github.com/Sanskriti0805/voiceops-ai) | Voice agent on the Gemini Live API. A founder asks in Hindi, Hinglish, English or Tamil why the site isn't selling, and it finds the cause in their analytics. | |
+| [voice-ai-receptionist](https://github.com/Sanskriti0805/voice-ai-receptionist) | Voice agent that books, moves and cancels hospital appointments, with an eval harness. | |
+| [kohra](https://github.com/Sanskriti0805/kohra) | Warns the vehicles behind a crash in fog. Built on AWS for Winter Hacks. [Live](https://live.d2nmit0c46887e.amplifyapp.com) | |
+| [IntegratedGov AI](https://github.com/Sanskriti0805/Prototype_AI_for_Bharat) | Team project for panchayats. Turns a citizen's voice complaint into a legal notice grounded in Indian law. [Live](https://prototype-ai-for-bharat.vercel.app/) | |
+| [Credify](https://github.com/Sanskriti0805/Credify) | Loan eligibility prediction that explains its decision and shows what to change before reapplying. [Live](https://credify-topaz.vercel.app) | |
+
+## What I work with
+
+TypeScript and Python. AI agents, voice, retrieval, evals, fine-tuning and MCP. Next.js, FastAPI and Node.js. AWS Bedrock, Gemini, Ollama, Supabase, Docker and Kubernetes.
