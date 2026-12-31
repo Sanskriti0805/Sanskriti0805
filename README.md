@@ -1,4 +1,4 @@
-# Hi, I'm Sanskriti
+<a href="https://sanskriti-arora-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="images/profile-dark.webp"><img alt="Sanskriti Arora: I build AI agents and the checks that tell you when they are wrong." src="images/profile-light.webp" width="100%"></picture></a>
 
 I build AI agents and the checks that tell you when they are wrong. I'm in Jaipur, India, finishing a B.Tech in Communication and Computer Engineering at LNMIIT in 2027.
 
@@ -17,6 +17,13 @@ I work in the founder's office at Valcat, a US-based GTM outbound company, where
 I'm working towards Google Summer of Code 2027 with these two organisations.
 
 ## Projects
+
+<a href="https://github.com/Sanskriti0805/source-only-qa"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-source-only-qa-dark.webp"><img alt="Source-only QA: says so when the answer is not in the document" src="images/card-source-only-qa-light.webp" width="49%"></picture></a>
+<a href="https://github.com/Sanskriti0805/invoice-erp-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-invoice-erp-agent-dark.webp"><img alt="Invoice to ERP Agent: reads supplier invoices and files them in Odoo" src="images/card-invoice-erp-agent-light.webp" width="49%"></picture></a>
+<a href="https://github.com/Sanskriti0805/tarnfield-submission-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-tarnfield-dark.webp"><img alt="Tarnfield Submission Desk: sorts insurance submissions for an underwriter" src="images/card-tarnfield-light.webp" width="49%"></picture></a>
+<a href="https://github.com/Sanskriti0805/voiceops-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-voiceops-dark.webp"><img alt="VoiceOps AI: ask out loud why your site is not selling" src="images/card-voiceops-light.webp" width="49%"></picture></a>
+<a href="https://github.com/Sanskriti0805/kohra"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-kohra-dark.webp"><img alt="Kohra: warns the vehicles behind a crash in fog" src="images/card-kohra-light.webp" width="49%"></picture></a>
+<a href="https://github.com/Sanskriti0805/Prototype_AI_for_Bharat"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-integratedgov-dark.webp"><img alt="IntegratedGov AI: turns a spoken complaint into a legal notice" src="images/card-integratedgov-light.webp" width="49%"></picture></a>
 
 | Project | What it does | What I measured |
 |---|---|---|
